@@ -2,6 +2,8 @@
 
 このドキュメントは、HelpDesk Motor Company FAQ 刷新ワークショップに参加する方が、2 時間のハンズオンを迷わず進められるようにまとめた手順書です。GUI 操作が中心ですが、必要に応じて CLI 補足資料（`docs/cli-cheatsheet.md`）も参照できます。
 
+|![GitHub Process](./assets/images/git-process.png)|
+|:-:|
 ---
 
 ## 0. 事前チェック（開始 10 分前まで）
